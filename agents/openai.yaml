@@ -1,0 +1,4 @@
+interface:
+  display_name: "Triagem de licitações do RJ"
+  short_description: "Revisar contratações e validar filas de alertas"
+  default_prompt: "Use $triagem-licitacoes-rj para revisar estas contratações e documentar quais merecem apuração."
