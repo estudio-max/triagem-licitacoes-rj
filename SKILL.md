@@ -11,6 +11,7 @@ A unidade de trabalho é uma pergunta verificável sobre uma contratação ou um
 
 - Para analisar compras, reconstruir processos ou cruzar fornecedores, use [regras de triagem e fontes](references/triagem.md).
 - Para avaliar um motor, um conjunto de rótulos ou uma alegação de precisão, aplique o [protocolo de validação](references/validacao.md).
+- Antes de confirmar qualquer sinal, passe pelas [checagens aprendidas com falsos positivos](references/falsos-positivos-aprendidos.md). Cada falso positivo novo vira item dessa lista no mesmo dia.
 - Para entregar uma fila, instruir um pedido de informação ou preparar uma minuta solicitada, use a [ficha de revisão](references/ficha.md).
 
 ## Conduza a análise
